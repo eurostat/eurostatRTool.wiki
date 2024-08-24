@@ -53,7 +53,7 @@ These files can be used as templates to be edited and updated
 accordingly.
 
 The sample files are available from the [GitHub page of the
-project](https://github.com/Randbee/eurostatRTool/), in the folder
+project](https://github.com/eurostat/eurostatRTool.git), in the folder
 `inst` and within the later, in the `extdata` folder.
 
 The two files containing the data respectively used in the
