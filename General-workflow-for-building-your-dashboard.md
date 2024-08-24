@@ -106,7 +106,7 @@ for specific visualisation purposes.
 First of all, we will describe the multiple display modes for the data
 that are allowed in the tool. Specifically, it is possible to implement
 seven different display modes: timeline plot (time series plot),
-comp\_barchart plot (vertical bar plot for comparisons across data),
+comp_barchart plot (vertical bar plot for comparisons across data),
 double scale plot (for displaying two different time series with
 different scale), point\_linechart plot (time series displayed as lines
 and points in the same plot), forecast plot (horizontal bar plot), map
@@ -126,26 +126,26 @@ find out how to generate the demonstration dashboards-. Specifically in
 the `Industrial producer prices` indicator, where only national data for
 Italy -no factor group- are displayed.
 
-<img src="img/IPP-italy.png" width="100%" style="display: block; margin: auto;" />
+<img src="https://github.com/eurostat/eurostatRTool/blob/main/vignettes/img/IPP-italy.png" width="100%" style="display: block; margin: auto;" />
 
 In contrast, in this same demonstration dashboard we can also find a
 timeline plot where multiple time series -belonging to different
 geopolitical entities- are displayed in the form of multiple line plots.
 
-<img src="img/IP-italy.png" width="100%" style="display: block; margin: auto;" />
+<img src="https://github.com/eurostat/eurostatRTool/blob/main/vignettes/img/IP-italy.png" width="100%" style="display: block; margin: auto;" />
 
-#### Comp\_barchart plot
+#### Comp_barchart plot
 
-The comp\_barchart plot is a bar plot which compares the last value of
+The comp_barchart plot is a bar plot which compares the last value of
 the time series for one indicator against the previous one, considering
 all the levels in the factor group contained in the column `DIM` within
 the `data.csv` file.
 
-A use case of comp\_barchart plot is shown in the NSI demonstration
+A use case of comp_barchart plot is shown in the NSI demonstration
 dashboard for the `Import prices` indicator, where the import prices of
 the last two months are compared for three different geographical areas.
 
-<img src="img/IP-bar-italy.png" width="100%" style="display: block; margin: auto;" />
+<img src="  img/IP-bar-italy.png" width="100%" style="display: block; margin: auto;" />
 
 Similarly, in the same demonstration dashboard, for the
 `Consumer prices (inflation)` indicator, inflation of the last two
@@ -559,7 +559,7 @@ For further guidance, you can see examples on how to write this `HTML`
 in the `dashboard-structure.xlsx` sample file.
 
 -   `comp_barchart`: this is a text field (not boolean), that must
-    contain `TRUE` if you want to show the comp\_barchart plot for the
+    contain `TRUE` if you want to show the comp_barchart plot for the
     indicator, and `FALSE` or keep empty in case not.
 
 -   `comp_barchart_ind`: in this field you have to indicate the unique
@@ -569,7 +569,7 @@ in the `dashboard-structure.xlsx` sample file.
     the information for building the plot.
 
 -   `comp_barchart_subtitle`: the subtitle to be displayed in the
-    comp\_barchart plot. Please avoid long subtitles as in the mobile
+    comp_barchart plot. Please avoid long subtitles as in the mobile
     version of the dashboard they could not look good.
 
 -   `comp_barchart_source`: the original source for the data to be
@@ -835,7 +835,7 @@ labelling the data series in the different display modes. The
 levels of the indicator's group -e.g., geopolitical entities, gender
 classes, indicator components, others- coded in the `data.csv` file with
 the labels that will be displayed for each group in the final dashboard.
-In fact, in the timeline plot legend and comp\_barchart x-axis labels,
+In fact, in the timeline plot legend and comp_barchart x-axis labels,
 we can notice that even if we are using the value in the `DIM` column of
 the data file, which is a code, what we are showing is a label. For
 example, according to the `dim-label.csv` sample data, for the `EU` code
@@ -853,13 +853,13 @@ contains three columns:
 -   `label`: the label to be displayed for each specific level of the
     group (i.e., for each code). These labels are used in the text
     describing the time series in the timeline plot legend. These labels
-    are also used in the comp\_barchart x-axis for the corresponding
+    are also used in the comp_barchart x-axis for the corresponding
     group level. Please avoid long labels because they could not look
     good in the dashboard, particularly in the mobile version.
 
 -   `group`: order to display the levels of the group in the legend of
-    the timeline plots and in the comp\_barchart plot x-axis. We can
-    notice that in the timeline plots legend and in the comp\_barchart
+    the timeline plots and in the comp_barchart plot x-axis. We can
+    notice that in the timeline plots legend and in the comp_barchart
     plot x-axis of the Eurostatistics demonstration dashboard there is
     some space between group levels. Only the first levels of the group
     are shown by default. For being part of the visualisation, the other
@@ -1486,7 +1486,7 @@ Eurostatistics colours.
 ## Graphs colours
 
 You can customise the colour palettes used for the plots as well. Two
-different colour palettes are used: one for the comp\_barchart plots and
+different colour palettes are used: one for the comp_barchart plots and
 an additional one for all other plots. You can update both palettes by
 calling the function:
 
@@ -1494,8 +1494,8 @@ calling the function:
                           bar_chart_colors_palette = NULL)
 
 Where the `colors_palette` parameter is for the colour palette used for
-all the plots except for the comp\_barchart, and the
-`bar_chart_colors_palette` is the colour palette for the comp\_barchart
+all the plots except for the comp_barchart, and the
+`bar_chart_colors_palette` is the colour palette for the comp_barchart
 plots.
 
 Both parameters are nullable, since you can decide to customise just one
