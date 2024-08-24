@@ -145,27 +145,27 @@ A use case of comp_barchart plot is shown in the NSI demonstration
 dashboard for the `Import prices` indicator, where the import prices of
 the last two months are compared for three different geographical areas.
 
-<img src="  img/IP-bar-italy.png" width="100%" style="display: block; margin: auto;" />
+<img src="https://github.com/eurostat/eurostatRTool/blob/main/vignettes/img/IP-bar-italy.png" width="100%" style="display: block; margin: auto;" />
 
 Similarly, in the same demonstration dashboard, for the
 `Consumer prices (inflation)` indicator, inflation of the last two
 months for all the available administrative regions included in the in
 the column `DIM` within the `data-italy.csv` file is displayed.
 
-<img src="img/inflation-bar-italy.png" width="100%" style="display: block; margin: auto;" />
+<img src="https://github.com/eurostat/eurostatRTool/blob/main/vignettes/img/inflation-bar-italy.png" width="100%" style="display: block; margin: auto;" />
 
 Apart from geopolitical or other geographical delimited entities, like
 countries or regions, we can also visualise other factor groups such as
 gender. See for instance the `Employment rate` indicator in the NSI
 demonstration dashboard:
 
-<img src="img/employment-italy.png" width="100%" style="display: block; margin: auto;" />
+<img src="https://github.com/eurostat/eurostatRTool/blob/main/vignettes/img/employment-italy.png" width="100%" style="display: block; margin: auto;" />
 
 or indicator components, such as in the case of the plots displaying the
 data for the `Components of GDP` indicator in the same demonstration
 dashboard:
 
-<img src="img/GDP-comp-italy.png" width="100%" style="display: block; margin: auto;" />
+<img src="https://github.com/eurostat/eurostatRTool/blob/main/vignettes/img/GDP-comp-italy.png" width="100%" style="display: block; margin: auto;" />
 
 #### Double scale plot
 
@@ -189,7 +189,7 @@ found in the Eurostatistics demonstration dashboard,
 Area (and below in the EU), with its trend and cycle, applying the three
 different estimation methods previously defined.
 
-<img src="img/double-scale.png" width="100%" style="display: block; margin: auto;" />
+<img src="https://github.com/eurostat/eurostatRTool/blob/main/vignettes/img/double-scale.png" width="100%" style="display: block; margin: auto;" />
 
 In principle, this double scale plot can be used to visualise any data
 series with different scale and not only decomposition results. However,
@@ -206,7 +206,7 @@ growth in the euro area, calculated by the Banca d'Italia. This is a
 specific plot used in the Eurostatistics scenario thus the only use case
 available is in this demonstration scenario for the â‚¬-coin indicator.
 
-<img src="img/ecoin.png" width="100%" style="display: block; margin: auto;" />
+<img src="https://github.com/eurostat/eurostatRTool/blob/main/vignettes/img/ecoin.png" width="100%" style="display: block; margin: auto;" />
 
 However, this display mode can be used with any other data specified in
 the `data.csv` file that requires to be visualised showing data series
@@ -222,14 +222,14 @@ indicator, showing forecasts for the GDP growth in years 2023 and 2024,
 made by different entities -European Commission, IMF, OECD, ECB- in
 different time periods -seasons and months-.
 
-<img src="img/forecasts.png" width="100%" style="display: block; margin: auto;" />
+<img src="https://github.com/eurostat/eurostatRTool/blob/main/vignettes/img/forecasts.png" width="100%" style="display: block; margin: auto;" />
 
 In the NSI demonstration dashboard, we can observe an alternative use
 case for this display mode. Instead of displaying the forecasts for two
 different years, the plots show forecasts for two different indicators:
 GDP and inflation.
 
-<img src="img/forecasts-italy.png" width="100%" style="display: block; margin: auto;" />
+<img src="https://github.com/eurostat/eurostatRTool/blob/main/vignettes/img/forecasts-italy.png" width="100%" style="display: block; margin: auto;" />
 
 Although this display mode was originally designed to visualise data on
 forecasts, the dashboard manager can select this visualisation type to
@@ -249,7 +249,7 @@ countries out of the EA. As a sample, below we show, from the
 Eurostatistics demonstration dashboard, the `GDP growth` indicator,
 showing GDP growth in the different Member States over time.
 
-<img src="img/map-GDP.png" width="100%" style="display: block; margin: auto;" />
+<img src="https://github.com/eurostat/eurostatRTool/blob/main/vignettes/img/map-GDP.png" width="100%" style="display: block; margin: auto;" />
 
 Please be aware that, due to an unexpected interaction between leaflet
 and the `storyboard` structure type for the secondary menu (see the
@@ -267,7 +267,7 @@ Finally, the indicators can be also visualised in the dashboard in
 tabular format, as in this example extracted for the `GDP growth`
 indicator in the Eurostatistics demonstration dashboard:
 
-<img src="img/table-GDP.png" width="100%" style="display: block; margin: auto;" />
+<img src="https://github.com/eurostat/eurostatRTool/blob/main/vignettes/img/table-GDP.png" width="100%" style="display: block; margin: auto;" />
 
 Now that you are aware of the visualisation functionalities that the
 tool provides, let's look deeper into the data files that are required.
@@ -321,13 +321,13 @@ geopolitical entities where the value is observed (e.g., `EU`, `EA`,
 Member State, regions) or any other type of group, such as gender, as in
 the `Employment rate` indicator within the sample file `data-italy.csv`:
 
-<img src="img/employment-italy.png" width="100%" style="display: block; margin: auto;" />
+<img src="https://github.com/eurostat/eurostatRTool/blob/main/vignettes/img/employment-italy.png" width="100%" style="display: block; margin: auto;" />
 
 indicator components, as in the `Components of GDP` indicator in the
 sample file `data-italy.csv`, where the `DIM` column contains different
 codes for the multiple components of the GDP:
 
-<img src="img/GDP-comp-italy.png" width="100%" style="display: block; margin: auto;" />
+<img src="https://github.com/eurostat/eurostatRTool/blob/main/vignettes/img/GDP-comp-italy.png" width="100%" style="display: block; margin: auto;" />
 
 Codes to be used in the `DIM` column can be any character string
 (avoiding blank spaces, which are not allowed, and using instead `-` or
@@ -403,7 +403,7 @@ year for which the forecast is made. The different rows in this sheet
 contain multiple forecasts for the same indicator and year provided by
 different institutions at different time points:
 
-<img src="img/forecasts.png" width="100%" style="display: block; margin: auto;" />
+<img src="https://github.com/eurostat/eurostatRTool/blob/main/vignettes/img/forecasts.png" width="100%" style="display: block; margin: auto;" />
 
 The data in the first two columns of the sheet are displayed in the two
 y-axes of the plot, whereas the x-axis shows the forecasts for the
@@ -425,7 +425,7 @@ example of this use case can be found in the `forecasts-italy.xlsx`
 sample file which has been used to build the NSI demonstration dashboard
 (see the `GDP and Inflation Forecasts`):
 
-<img src="img/forecasts-italy.png" width="100%" style="display: block; margin: auto;" />
+<img src="https://github.com/eurostat/eurostatRTool/blob/main/vignettes/img/forecasts-italy.png" width="100%" style="display: block; margin: auto;" />
 
 While keeping the data format and structure of the input file, a variety
 of data and groups (and not only forecasts by indicator/forecasts by
@@ -445,7 +445,7 @@ sample file contains the forecasts for the indicator made by different
 institutions at different time points, are displayed as different data
 series in the plot (see the Eurostatiscs demonstration dashboard):
 
-<img src="img/forecasts-type2.png" width="100%" style="display: block; margin: auto;" />
+<img src="https://github.com/eurostat/eurostatRTool/blob/main/vignettes/img/forecasts-type2.png" width="100%" style="display: block; margin: auto;" />
 
 From the eight subsequent data columns, the data on the first four ones
 are displayed in one plot, whereas the last four ones are included in a
@@ -919,7 +919,7 @@ GDP in the Euro Area (and below in the EU) is shown together with its
 trend and cycle (derived from three different filters for their
 estimation).
 
-<img src="img/double-scale.png" width="100%" style="display: block; margin: auto;" />
+<img src="https://github.com/eurostat/eurostatRTool/blob/main/vignettes/img/double-scale.png" width="100%" style="display: block; margin: auto;" />
 
 For this element, in the `double_scale_ind` column of the
 `dashboard_structure.xlsx`, the code `GDP` is indicated. So, how the
@@ -1103,7 +1103,7 @@ In contrast to the demonstration dashboards which have a `storyboard`
 structure for the secondary heading, below an example of `dropdown`
 structure:
 
-<img src="img/dropdown-menu.png" width="100%" style="display: block; margin: auto;" />
+<img src="https://github.com/eurostat/eurostatRTool/blob/main/vignettes/img/dropdown-menu.png" width="100%" style="display: block; margin: auto;" />
 
 You can run any of these functions at any time for updating the
 corresponding file or setting. However, we strongly recommend updating
@@ -1560,8 +1560,3 @@ below:
 By implementing these strategies, you can effectively reduce the HTML
 file size of your dashboard, ensuring optimal website performance and
 preventing slow loading times.
-
-## DONE!
-
-That's all you need to know about this powerful package. We hope that
-you enjoyed reading and the whole learning process.
